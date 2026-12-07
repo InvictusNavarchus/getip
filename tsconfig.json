@@ -1,8 +1,8 @@
 {
 	"compilerOptions": {
-		"target": "ES2022",
-		"module": "ES2022",
-		"lib": ["ES2022"],
+		"target": "ESNext",
+		"module": "ESNext",
+		"lib": ["ESNext"],
 		"moduleResolution": "bundler",
 		"types": ["@cloudflare/workers-types", "bun-types"],
 		"resolveJsonModule": true,
