@@ -26,16 +26,17 @@ A simple, self-hostable, robust API that returns your IP address and location in
 Returns the client IP address with location information derived from Cloudflare's geolocation data.
 
 **Success Response (200 OK)**
+
 ```json
 {
-  "ip": "203.0.113.42",
-  "asn": 13335,
-  "asOrganization": "CLOUDFLARENET",
-  "city": "San Francisco",
-  "region": "California",
-  "country": "US",
-  "timezone": "America/Los_Angeles",
-  "timestamp": "2026-01-19T03:08:32.000Z"
+	"ip": "203.0.113.42",
+	"asn": 13335,
+	"asOrganization": "CLOUDFLARENET",
+	"city": "San Francisco",
+	"region": "California",
+	"country": "US",
+	"timezone": "America/Los_Angeles",
+	"timestamp": "2026-01-19T03:08:32.000Z"
 }
 ```
 
@@ -44,6 +45,7 @@ Returns the client IP address with location information derived from Cloudflare'
 Returns only the IP address as plain text. Useful for shell scripts and simple integrations.
 
 **Success Response (200 OK)**
+
 ```
 203.0.113.42
 ```
@@ -53,6 +55,7 @@ Returns only the IP address as plain text. Useful for shell scripts and simple i
 Returns all request headers and Cloudflare metadata. Useful for debugging and understanding what data Cloudflare provides.
 
 **Success Response (200 OK)**
+
 ```json
 {
   "headers": {
@@ -117,6 +120,7 @@ bunx tsc --noEmit
 ### Testing
 
 **Quick API Tests**
+
 ```bash
 bun run test
 ```

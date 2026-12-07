@@ -12,11 +12,13 @@ This directory contains the test suite for the GetIP API using [Vitest](https://
 Before running tests, ensure:
 
 1. **Environment Variables**: Create a `.env` file with:
+
    ```bash
    TEST_ENDPOINT_URL=http://localhost:8787
    ```
 
 2. **Dev Server Running**: The tests require a running instance of the API:
+
    ```bash
    bun run dev
    ```
