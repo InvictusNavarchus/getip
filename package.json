@@ -4,6 +4,7 @@
 	"description": "Simple API to return client IP address on Cloudflare Workers",
 	"main": "src/index.ts",
 	"type": "module",
+	"packageManager": "bun@1.5.0",
 	"scripts": {
 		"format": "biome format --write",
 		"lint": "biome lint",
